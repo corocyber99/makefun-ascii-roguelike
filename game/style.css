@@ -1,0 +1,8 @@
+body { background:#0d141b; color:#dbe7f3; font-family:ui-monospace,Menlo,Consolas,monospace; margin:16px; }
+header h1 { margin:0; font-size:26px; color:#ffd75e; } header p { margin:4px 0 12px; color:#9fb4c7; }
+main { display:flex; gap:16px; align-items:flex-start; }
+#map { background:#0a0f14; border:2px solid #33506b; padding:10px; font-size:19px; line-height:1.15; letter-spacing:2px; margin:0; }
+aside { width:380px; display:flex; flex-direction:column; gap:10px; }
+.panel { background:#13202d; border:1px solid #33506b; padding:10px 12px; line-height:1.5; font-size:14px; }
+.controls { color:#9fb4c7; } input,button { font:inherit; background:#0d141b; color:#ffd75e; border:1px solid #33506b; padding:3px 8px; }
+#banner { font-size:22px; color:#ffd75e; margin-top:12px; }

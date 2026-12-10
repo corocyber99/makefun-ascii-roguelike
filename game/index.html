@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>When the Mountain Calls — ASCII Roguelike</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🏔 When the Mountain Calls</h1><p>Nine seeded regions · one @ · gear opens the way · the pass changes behind you</p></header>
+<main>
+  <pre id="map" aria-label="ASCII map"></pre>
+  <aside>
+    <div id="hud" class="panel"></div>
+    <div class="panel"><b>Foe intents (telegraphed)</b><br><span id="intents"></span></div>
+    <div id="log" class="panel"></div>
+    <div class="panel controls">
+      Move / bump-attack: arrows, WASD, HJKL, diagonals YUBN<br>
+      <b>F</b> throw stone (interrupt) · <b>Q</b> gear trick · <b>.</b> wait<br>
+      Step off red tiles, guard-bait, use scree &amp; ice. Death ends the run.<br>
+      Seed <input id="seed" size="14"> <button id="new">New run</button>
+    </div>
+  </aside>
+</main>
+<div id="banner"></div>
+<script type="module" src="js/main.js"></script>
+</body></html>
